@@ -1,0 +1,6 @@
+{
+  "name": "Prospector B2B Local & Copiloto WhatsApp",
+  "description": "Engine B2B para prospecção local e corporativa, diagnóstico comercial de presença digital, Copiloto WhatsApp em Modo Seguro e Mini-CRM.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
